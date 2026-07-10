@@ -1,0 +1,67 @@
+body {
+    margin: 7%;
+    background-image: url(/project/edoc-doctor-appointment-system-main/img/b4.jpg);
+}
+
+.container {
+    width: 50%;
+    margin: 0;
+    padding: 0;
+    border: 1.5px solid black;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px black;
+    animation: transitionIn-Y-over 0.5s;
+}
+
+.container:hover{
+    filter: brightness(.9);
+    cursor: pointer;
+}
+
+td {
+    text-align: center;
+}
+
+.header-text {
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    font-size: 17px;
+    color: black;
+}
+
+.form-label {
+    color: rgb(44, 44, 44);
+    text-align: left;
+    font-size: 14px;
+}
+
+.label-td {
+    text-align: left;
+    padding-top: 10px;
+}
+
+.hover-link1 {
+    font-weight: bold;
+}
+
+.hover-link1:hover {
+    opacity: 0.8;
+    transition: 0.5s;
+}
+
+.login-btn {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.login-btn:hover{
+    background-color: rgb(50, 73, 173);
+    color: #fff;
+    transition: all ease-in;
+    box-shadow: 3px 3px black inset;
+}

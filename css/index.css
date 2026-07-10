@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: url("../img/bg01.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.full-height {
+    width: 100%;
+    min-height: 100vh;
+    background: rgba(26, 26, 26, 0.55);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.edoc-logo {
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 20px;
+    cursor: pointer;
+    animation: transitionIn-Y-over .5s;
+}
+
+.edoc-logo-sub {
+    color: rgba(255, 255, 255, .75);
+    font-size: 12px;
+}
+
+.nav-item {
+    color: rgba(255, 255, 255, .75);
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.nav-item:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.heading-text {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 29%;
+    text-shadow: 4px 2px 5px #000;
+}
+
+.sub-text2 {
+    color: #fff;
+    font-size: 15px;
+    line-height: 30px;
+    text-align: center;
+    margin-top: 15px;
+    text-shadow: 3px 5px 4px #000000;
+}
+
+.register-btn {
+    background: rgba(255, 255, 255, .75);
+    color: #345cc4;
+    border: none;
+    border-radius: 6px;
+    padding: 112px 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.register-btn:hover {
+    background: #345cc4;
+    color: #fff;
+}
+
+.footer-hashen {
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    font-size: 13px;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+.login-btn{
+    color: #fff;
+}
+
+@keyframes transitionIn-Y-over {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

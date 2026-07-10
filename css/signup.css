@@ -1,0 +1,131 @@
+body {
+    margin: 2%;
+    background-color: #fff;
+    background-image: url(/project/edoc-doctor-appointment-system-main/img/b3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container {
+    width: 40%;
+    margin: 4pc auto;
+    padding: 8px;
+    border: 1.5px solid black;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px black;
+    animation: transitionIn-Y-over 0.5s;
+    background-size: 100%;
+    filter: brightness(.9);
+}
+
+td {
+    text-align: center;
+    padding: 2px;
+}
+
+.header-text {
+    font-weight: 600;
+    font-size: 28px;
+    letter-spacing: -1px;
+    margin-bottom: 5px;
+}
+
+.sub-text {
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+.form-label {
+    color: rgb(44, 44, 44);
+    text-align: left;
+    font-size: 14px;
+    font-weight: bolder;
+}
+
+.label-td {
+    text-align: left;
+    padding-top: 5px;
+}
+
+.label-td .form-label {
+    font-size: 18px;
+}
+
+input {
+    font-size: 14px;
+    border: 2px solid black;
+    border-radius: 3px;
+    width: 220px;
+    height: 22px;
+    padding: 2px 6px;
+    box-sizing: border-box;
+}
+
+input:hover {
+    font-weight: bold;
+    box-shadow: 2px 2px black;
+    transition: all ease-in 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: deepskyblue;
+    box-shadow: 0 0 5px deepskyblue;
+}
+
+::placeholder {
+    font-size: 14px;
+    color: black;
+    padding-left: 5px;
+}
+
+.hover-link1 {
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.hover-link1:hover {
+    opacity: 0.8;
+    transition: 0.5s;
+    color: black;
+}
+
+.login-btn {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 170px;
+    height: 28px;
+    border-radius: 4px;
+}
+
+.login-btn:hover {
+    box-shadow: 2px 2px deepskyblue;
+    transition: all ease-in-out 0.1s;
+    cursor: pointer;
+}
+
+.next-btn:hover {
+    font-weight: bold;
+    box-shadow: 2px 2px black;
+    transition: all ease-in-out 0.1s;
+}
+
+.reset-btn:hover {
+    font-weight: bold;
+    box-shadow: 2px 2px black;
+    transition: all ease 0.1s;
+}
+
+@keyframes transitionIn-Y-over {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
